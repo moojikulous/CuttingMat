@@ -1,0 +1,10 @@
+The fonts in this folder are free to use and share in this app.
+
+Kalam, DM Serif Display, Courier Prime, Cutive Mono, Pinyon Script,
+Barlow Condensed and Bricolage Grotesque: SIL Open Font License 1.1
+https://openfontlicense.org
+
+Special Elite: Apache License 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+Files taken from the Fontsource packages (https://fontsource.org).
